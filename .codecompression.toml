@@ -1,0 +1,6 @@
+[scanner]
+include = ["*.py"]
+exclude = [".git/**", ".venv/**", "build/**", "dist/**", "**/__pycache__/**", "**/site-packages/**", "**/node_modules/**"]
+max_file_bytes = 1000000
+long_function_lines = 60
+branch_threshold = 8
